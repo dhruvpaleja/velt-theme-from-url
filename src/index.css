@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@font-face { font-family: "Urbanist"; src: url("./fonts/urbanist.woff2") format("woff2"); font-weight: 300 800; font-display: swap; }
+@font-face { font-family: "ISerif"; src: url("./fonts/serif-it.woff2") format("woff2"); font-style: italic; font-weight: 400; font-display: swap; }
+@font-face { font-family: "JMono"; src: url("./fonts/mono.woff2") format("woff2"); font-weight: 400 600; font-display: swap; }
+
+@theme {
+  --font-sans: "Urbanist", system-ui, sans-serif;
+  --font-mono: "JMono", ui-monospace, monospace;
+  --color-paper: #f7f7f4;
+  --color-paper2: #edede9;
+  --color-ink: #26251e;
+  --color-coal: #0b0b0a;
+  --color-stone: #7a7974;
+  --color-line: #dcdbd5;
+  --color-flame: #f54e00;
+  --color-moss: #34785c;
+  --color-sand: #c08532;
+}
+
+html { background: var(--color-paper); color: var(--color-ink); -webkit-font-smoothing: antialiased; }
+body { font-family: var(--font-sans); overflow-x: hidden; }
+::selection { background: #f54e0033; }
+
+.kin { font-weight: 700; letter-spacing: -0.05em; line-height: 0.92; }
+.it { font-family: "ISerif", serif; font-style: italic; font-weight: 400; letter-spacing: -0.02em; }
+.mono { font-family: var(--font-mono); }
+
+.btn { display: inline-flex; align-items: center; gap: .5rem; border-radius: 10px; padding: .8rem 1.15rem; font-weight: 600; transition: transform .2s, background .2s; }
+.btn:hover { transform: translateY(-1px); }
+
+/* the mock Velt comment dialog reads ONLY real --velt-* token names */
+.vd { font-family: var(--velt-default-font-family); background: var(--velt-light-mode-background-0); color: var(--velt-light-mode-text-0);
+  border: 1px solid var(--velt-light-mode-border-6); border-radius: var(--velt-border-radius-lg); transition: background .5s, color .5s, border-color .5s, border-radius .5s; }
+.vd .sub { color: var(--velt-light-mode-text-8); }
+.vd .soft { background: var(--velt-light-mode-background-2); border-radius: var(--velt-border-radius-md); }
+.vd .line { border-color: var(--velt-light-mode-border-4); }
+.vd .acc { background: var(--velt-light-mode-accent); color: var(--velt-light-mode-accent-foreground); border-radius: var(--velt-border-radius-md); transition: background .5s; }
+.vd .acc:hover { background: var(--velt-light-mode-accent-hover); }
+.vd .acct { color: var(--velt-light-mode-accent-text); }
+.vd .accl { background: var(--velt-light-mode-accent-light); color: var(--velt-light-mode-accent-text); }
+.vd.dark { background: var(--velt-dark-mode-background-0); color: var(--velt-dark-mode-text-0); border-color: var(--velt-dark-mode-border-6); }
+.vd.dark .sub { color: var(--velt-dark-mode-text-8); }
+.vd.dark .soft { background: var(--velt-dark-mode-background-2); }
+.vd.dark .line { border-color: var(--velt-dark-mode-border-4); }
+.vd.dark .acc { background: var(--velt-dark-mode-accent); color: var(--velt-dark-mode-accent-foreground); }
+.vd.dark .acct { color: var(--velt-dark-mode-accent-text); }
+.vd.dark .accl { background: var(--velt-dark-mode-accent-light); color: var(--velt-dark-mode-accent-text); }
+.pin { background: var(--velt-light-mode-accent); color: var(--velt-light-mode-accent-foreground); transition: background .5s; }
+
+@keyframes marq { to { transform: translateX(-50%); } }
+.marq { animation: marq 60s linear infinite; }
+.marq:hover { animation-play-state: paused; }
+@keyframes blink { 50% { opacity: 0; } }
+.caret { animation: blink 1s steps(1) infinite; }
+@media (prefers-reduced-motion: reduce) { .marq, .caret { animation: none; } }

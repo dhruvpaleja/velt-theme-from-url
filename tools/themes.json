@@ -1,0 +1,356 @@
+[
+ {
+  "light": {
+   "accent": "#F93576",
+   "accent-hover": "#D42D64",
+   "accent-light": "#FFEFF4",
+   "accent-text": "#AE2553",
+   "accent-foreground": "#0A0A0A",
+   "accent-transparent": "rgba(249, 53, 118, 0.08)",
+   "background-0": "#FFFFFF",
+   "background-1": "#FAFAFB",
+   "background-2": "#F5F6F7",
+   "border-4": "#ECECEE",
+   "border-6": "#E2E3E6",
+   "text-0": "#0C142B",
+   "text-4": "#494F60",
+   "text-8": "#868A95"
+  },
+  "dark": {
+   "accent": "#F93576",
+   "accent-hover": "#FA538B",
+   "accent-text": "#FB7CA6",
+   "accent-foreground": "#0A0A0A",
+   "accent-light": "#321230",
+   "background-0": "#0F0C24",
+   "background-1": "#1A182E",
+   "background-2": "#211F35",
+   "border-4": "#2F2D41",
+   "border-6": "#3D3B4E",
+   "text-0": "#F5F5F5",
+   "text-4": "#B0AFB6",
+   "text-8": "#767582"
+  },
+  "shared": {
+   "border-radius-md": "16px",
+   "border-radius-lg": "20px",
+   "default-font-family": "\"Poppins\", system-ui, sans-serif"
+  },
+  "css": ":root {\n  --velt-light-mode-accent: #F93576;\n  --velt-light-mode-accent-hover: #D42D64;\n  --velt-light-mode-accent-light: #FFEFF4;\n  --velt-light-mode-accent-text: #AE2553;\n  --velt-light-mode-accent-foreground: #0A0A0A;\n  --velt-light-mode-accent-transparent: rgba(249, 53, 118, 0.08);\n  --velt-light-mode-background-0: #FFFFFF;\n  --velt-light-mode-background-1: #FAFAFB;\n  --velt-light-mode-background-2: #F5F6F7;\n  --velt-light-mode-border-4: #ECECEE;\n  --velt-light-mode-border-6: #E2E3E6;\n  --velt-light-mode-text-0: #0C142B;\n  --velt-light-mode-text-4: #494F60;\n  --velt-light-mode-text-8: #868A95;\n  --velt-border-radius-md: 16px;\n  --velt-border-radius-lg: 20px;\n  --velt-default-font-family: \"Poppins\", system-ui, sans-serif;\n}\n:root[data-velt-theme=\"dark\"] {\n  --velt-dark-mode-accent: #F93576;\n  --velt-dark-mode-accent-hover: #FA538B;\n  --velt-dark-mode-accent-text: #FB7CA6;\n  --velt-dark-mode-accent-foreground: #0A0A0A;\n  --velt-dark-mode-accent-light: #321230;\n  --velt-dark-mode-background-0: #0F0C24;\n  --velt-dark-mode-background-1: #1A182E;\n  --velt-dark-mode-background-2: #211F35;\n  --velt-dark-mode-border-4: #2F2D41;\n  --velt-dark-mode-border-6: #3D3B4E;\n  --velt-dark-mode-text-0: #F5F5F5;\n  --velt-dark-mode-text-4: #B0AFB6;\n  --velt-dark-mode-text-8: #767582;\n}\n",
+  "evidence": {
+   "accent_from": "button \"Build Your Finance Solution\"",
+   "font": "Poppins",
+   "h1": "Finally, a Finance Platform Built Around Your Team.",
+   "title": "Datarails FinanceOS: Trusted AI for Finance Teams - Datarails",
+   "contrast_fg_on_accent": 5.47,
+   "contrast_text_on_bg": 18.25
+  },
+  "url": "https://www.datarails.com",
+  "shot": "datarails",
+  "seconds": 13.5
+ },
+ {
+  "light": {
+   "accent": "#CEFF66",
+   "accent-hover": "#AFD957",
+   "accent-light": "#F0F5EA",
+   "accent-text": "#90B247",
+   "accent-foreground": "#0A0A0A",
+   "accent-transparent": "rgba(206, 255, 102, 0.08)",
+   "background-0": "#F3F4F6",
+   "background-1": "#EFEFF1",
+   "background-2": "#EAEBED",
+   "border-4": "#E1E2E3",
+   "border-6": "#D8D9DA",
+   "text-0": "#141109",
+   "text-4": "#4C4A44",
+   "text-8": "#848280"
+  },
+  "dark": {
+   "accent": "#CEFF66",
+   "accent-hover": "#D5FF7D",
+   "accent-text": "#DFFF9C",
+   "accent-foreground": "#0A0A0A",
+   "accent-light": "#2D3424",
+   "background-0": "#111018",
+   "background-1": "#1C1B23",
+   "background-2": "#23222A",
+   "border-4": "#313037",
+   "border-6": "#3F3E44",
+   "text-0": "#F5F5F5",
+   "text-4": "#B1B0B3",
+   "text-8": "#78777B"
+  },
+  "shared": {
+   "border-radius-md": "8px",
+   "border-radius-lg": "12px",
+   "default-font-family": "\"Roc Grotesk\", system-ui, sans-serif"
+  },
+  "css": ":root {\n  --velt-light-mode-accent: #CEFF66;\n  --velt-light-mode-accent-hover: #AFD957;\n  --velt-light-mode-accent-light: #F0F5EA;\n  --velt-light-mode-accent-text: #90B247;\n  --velt-light-mode-accent-foreground: #0A0A0A;\n  --velt-light-mode-accent-transparent: rgba(206, 255, 102, 0.08);\n  --velt-light-mode-background-0: #F3F4F6;\n  --velt-light-mode-background-1: #EFEFF1;\n  --velt-light-mode-background-2: #EAEBED;\n  --velt-light-mode-border-4: #E1E2E3;\n  --velt-light-mode-border-6: #D8D9DA;\n  --velt-light-mode-text-0: #141109;\n  --velt-light-mode-text-4: #4C4A44;\n  --velt-light-mode-text-8: #848280;\n  --velt-border-radius-md: 8px;\n  --velt-border-radius-lg: 12px;\n  --velt-default-font-family: \"Roc Grotesk\", system-ui, sans-serif;\n}\n:root[data-velt-theme=\"dark\"] {\n  --velt-dark-mode-accent: #CEFF66;\n  --velt-dark-mode-accent-hover: #D5FF7D;\n  --velt-dark-mode-accent-text: #DFFF9C;\n  --velt-dark-mode-accent-foreground: #0A0A0A;\n  --velt-dark-mode-accent-light: #2D3424;\n  --velt-dark-mode-background-0: #111018;\n  --velt-dark-mode-background-1: #1C1B23;\n  --velt-dark-mode-background-2: #23222A;\n  --velt-dark-mode-border-4: #313037;\n  --velt-dark-mode-border-6: #3F3E44;\n  --velt-dark-mode-text-0: #F5F5F5;\n  --velt-dark-mode-text-4: #B1B0B3;\n  --velt-dark-mode-text-8: #78777B;\n}\n",
+  "evidence": {
+   "accent_from": "link colour",
+   "font": "Roc Grotesk",
+   "h1": "The AI landing page builder CRO platform.",
+   "title": "The AI Landing Page Builder | Leadpages",
+   "contrast_fg_on_accent": 17.08,
+   "contrast_text_on_bg": 17.13
+  },
+  "url": "https://www.leadpages.com",
+  "shot": "leadpages",
+  "seconds": 4.8
+ },
+ {
+  "light": {
+   "accent": "#2F2AA2",
+   "accent-hover": "#28248A",
+   "accent-light": "#EEEEF8",
+   "accent-text": "#2F2AA2",
+   "accent-foreground": "#FFFFFF",
+   "accent-transparent": "rgba(47, 42, 162, 0.08)",
+   "background-0": "#FFFFFF",
+   "background-1": "#FAFAFB",
+   "background-2": "#F5F5F6",
+   "border-4": "#EBEBEE",
+   "border-6": "#E1E1E5",
+   "text-0": "#02012A",
+   "text-4": "#41405F",
+   "text-8": "#808094"
+  },
+  "dark": {
+   "accent": "#2F2AA2",
+   "accent-hover": "#4E4AB0",
+   "accent-text": "#7875C3",
+   "accent-foreground": "#FFFFFF",
+   "accent-light": "#09073C",
+   "background-0": "#02012A",
+   "background-1": "#0E0D34",
+   "background-2": "#15153A",
+   "border-4": "#242346",
+   "border-6": "#333253",
+   "text-0": "#F5F5F5",
+   "text-4": "#ACACB8",
+   "text-8": "#6F6F85"
+  },
+  "shared": {
+   "border-radius-md": "16px",
+   "border-radius-lg": "20px",
+   "default-font-family": "\"Public Sans\", system-ui, sans-serif"
+  },
+  "css": ":root {\n  --velt-light-mode-accent: #2F2AA2;\n  --velt-light-mode-accent-hover: #28248A;\n  --velt-light-mode-accent-light: #EEEEF8;\n  --velt-light-mode-accent-text: #2F2AA2;\n  --velt-light-mode-accent-foreground: #FFFFFF;\n  --velt-light-mode-accent-transparent: rgba(47, 42, 162, 0.08);\n  --velt-light-mode-background-0: #FFFFFF;\n  --velt-light-mode-background-1: #FAFAFB;\n  --velt-light-mode-background-2: #F5F5F6;\n  --velt-light-mode-border-4: #EBEBEE;\n  --velt-light-mode-border-6: #E1E1E5;\n  --velt-light-mode-text-0: #02012A;\n  --velt-light-mode-text-4: #41405F;\n  --velt-light-mode-text-8: #808094;\n  --velt-border-radius-md: 16px;\n  --velt-border-radius-lg: 20px;\n  --velt-default-font-family: \"Public Sans\", system-ui, sans-serif;\n}\n:root[data-velt-theme=\"dark\"] {\n  --velt-dark-mode-accent: #2F2AA2;\n  --velt-dark-mode-accent-hover: #4E4AB0;\n  --velt-dark-mode-accent-text: #7875C3;\n  --velt-dark-mode-accent-foreground: #FFFFFF;\n  --velt-dark-mode-accent-light: #09073C;\n  --velt-dark-mode-background-0: #02012A;\n  --velt-dark-mode-background-1: #0E0D34;\n  --velt-dark-mode-background-2: #15153A;\n  --velt-dark-mode-border-4: #242346;\n  --velt-dark-mode-border-6: #333253;\n  --velt-dark-mode-text-0: #F5F5F5;\n  --velt-dark-mode-text-4: #ACACB8;\n  --velt-dark-mode-text-8: #6F6F85;\n}\n",
+  "evidence": {
+   "accent_from": "button \"Try for free\"",
+   "font": "Public Sans",
+   "h1": "AGENTIC AI REVENUE EXECUTION PLATFORM",
+   "title": "Trumpet | AI Execution Layer for Revenue Teams",
+   "contrast_fg_on_accent": 10.64,
+   "contrast_text_on_bg": 20.19
+  },
+  "url": "https://www.sendtrumpet.com",
+  "shot": "sendtrumpet",
+  "seconds": 10.3
+ },
+ {
+  "url": "https://butter.us",
+  "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://butter.us/\nCall log:\n  - navigating to \"https://butter.us/\", waiting until \"domcontentloaded\"\n"
+ },
+ {
+  "light": {
+   "accent": "#5DCE4E",
+   "accent-hover": "#4FAF42",
+   "accent-light": "#F2FBF1",
+   "accent-text": "#419037",
+   "accent-foreground": "#0A0A0A",
+   "accent-transparent": "rgba(93, 206, 78, 0.08)",
+   "background-0": "#FFFFFF",
+   "background-1": "#FAFAFA",
+   "background-2": "#F6F6F6",
+   "border-4": "#EDEDED",
+   "border-6": "#E4E4E4",
+   "text-0": "#1A1A1A",
+   "text-4": "#535353",
+   "text-8": "#8C8C8C"
+  },
+  "dark": {
+   "accent": "#5DCE4E",
+   "accent-hover": "#75D569",
+   "accent-text": "#96DF8C",
+   "accent-foreground": "#0A0A0A",
+   "accent-light": "#1B2C18",
+   "background-0": "#0F0F0F",
+   "background-1": "#1A1A1A",
+   "background-2": "#212121",
+   "border-4": "#2F2F2F",
+   "border-6": "#3D3D3D",
+   "text-0": "#F5F5F5",
+   "text-4": "#B0B0B0",
+   "text-8": "#767676"
+  },
+  "shared": {
+   "border-radius-md": "4px",
+   "border-radius-lg": "8px",
+   "default-font-family": "\"Merriweather\", system-ui, sans-serif"
+  },
+  "css": ":root {\n  --velt-light-mode-accent: #5DCE4E;\n  --velt-light-mode-accent-hover: #4FAF42;\n  --velt-light-mode-accent-light: #F2FBF1;\n  --velt-light-mode-accent-text: #419037;\n  --velt-light-mode-accent-foreground: #0A0A0A;\n  --velt-light-mode-accent-transparent: rgba(93, 206, 78, 0.08);\n  --velt-light-mode-background-0: #FFFFFF;\n  --velt-light-mode-background-1: #FAFAFA;\n  --velt-light-mode-background-2: #F6F6F6;\n  --velt-light-mode-border-4: #EDEDED;\n  --velt-light-mode-border-6: #E4E4E4;\n  --velt-light-mode-text-0: #1A1A1A;\n  --velt-light-mode-text-4: #535353;\n  --velt-light-mode-text-8: #8C8C8C;\n  --velt-border-radius-md: 4px;\n  --velt-border-radius-lg: 8px;\n  --velt-default-font-family: \"Merriweather\", system-ui, sans-serif;\n}\n:root[data-velt-theme=\"dark\"] {\n  --velt-dark-mode-accent: #5DCE4E;\n  --velt-dark-mode-accent-hover: #75D569;\n  --velt-dark-mode-accent-text: #96DF8C;\n  --velt-dark-mode-accent-foreground: #0A0A0A;\n  --velt-dark-mode-accent-light: #1B2C18;\n  --velt-dark-mode-background-0: #0F0F0F;\n  --velt-dark-mode-background-1: #1A1A1A;\n  --velt-dark-mode-background-2: #212121;\n  --velt-dark-mode-border-4: #2F2F2F;\n  --velt-dark-mode-border-6: #3D3D3D;\n  --velt-dark-mode-text-0: #F5F5F5;\n  --velt-dark-mode-text-4: #B0B0B0;\n  --velt-dark-mode-text-8: #767676;\n}\n",
+  "evidence": {
+   "accent_from": "button \"Learn more\"",
+   "font": "Merriweather",
+   "h1": "Powering Educational Opportunity for Public and Private School Students",
+   "title": "ClassWallet | Digital Wallet Solution - Fund management for state education prog",
+   "contrast_fg_on_accent": 9.81,
+   "contrast_text_on_bg": 17.4
+  },
+  "url": "https://classwallet.com",
+  "shot": "classwallet",
+  "seconds": 28.3
+ },
+ {
+  "light": {
+   "accent": "#4739E6",
+   "accent-hover": "#3C30C4",
+   "accent-light": "#E6E5F3",
+   "accent-text": "#4739E6",
+   "accent-foreground": "#FFFFFF",
+   "accent-transparent": "rgba(71, 57, 230, 0.08)",
+   "background-0": "#F4F4F4",
+   "background-1": "#F0F0F0",
+   "background-2": "#ECECEC",
+   "border-4": "#E3E3E3",
+   "border-6": "#DBDBDB",
+   "text-0": "#212121",
+   "text-4": "#565656",
+   "text-8": "#8A8A8A"
+  },
+  "dark": {
+   "accent": "#4739E6",
+   "accent-hover": "#6357EA",
+   "accent-text": "#877EEF",
+   "accent-foreground": "#FFFFFF",
+   "accent-light": "#0B0923",
+   "background-0": "#000000",
+   "background-1": "#0C0C0C",
+   "background-2": "#141414",
+   "border-4": "#222222",
+   "border-6": "#313131",
+   "text-0": "#F5F5F5",
+   "text-4": "#ACACAC",
+   "text-8": "#6E6E6E"
+  },
+  "shared": {
+   "border-radius-md": "3px",
+   "border-radius-lg": "7px",
+   "default-font-family": "\"Poppins\", system-ui, sans-serif"
+  },
+  "css": ":root {\n  --velt-light-mode-accent: #4739E6;\n  --velt-light-mode-accent-hover: #3C30C4;\n  --velt-light-mode-accent-light: #E6E5F3;\n  --velt-light-mode-accent-text: #4739E6;\n  --velt-light-mode-accent-foreground: #FFFFFF;\n  --velt-light-mode-accent-transparent: rgba(71, 57, 230, 0.08);\n  --velt-light-mode-background-0: #F4F4F4;\n  --velt-light-mode-background-1: #F0F0F0;\n  --velt-light-mode-background-2: #ECECEC;\n  --velt-light-mode-border-4: #E3E3E3;\n  --velt-light-mode-border-6: #DBDBDB;\n  --velt-light-mode-text-0: #212121;\n  --velt-light-mode-text-4: #565656;\n  --velt-light-mode-text-8: #8A8A8A;\n  --velt-border-radius-md: 3px;\n  --velt-border-radius-lg: 7px;\n  --velt-default-font-family: \"Poppins\", system-ui, sans-serif;\n}\n:root[data-velt-theme=\"dark\"] {\n  --velt-dark-mode-accent: #4739E6;\n  --velt-dark-mode-accent-hover: #6357EA;\n  --velt-dark-mode-accent-text: #877EEF;\n  --velt-dark-mode-accent-foreground: #FFFFFF;\n  --velt-dark-mode-accent-light: #0B0923;\n  --velt-dark-mode-background-0: #000000;\n  --velt-dark-mode-background-1: #0C0C0C;\n  --velt-dark-mode-background-2: #141414;\n  --velt-dark-mode-border-4: #222222;\n  --velt-dark-mode-border-6: #313131;\n  --velt-dark-mode-text-0: #F5F5F5;\n  --velt-dark-mode-text-4: #ACACAC;\n  --velt-dark-mode-text-8: #6E6E6E;\n}\n",
+  "evidence": {
+   "accent_from": "button \"FLYR & Riyadh Air: The first \u2013 and only \"",
+   "font": "Poppins",
+   "h1": "The only native Offer & Order platform live today",
+   "title": "FLYR | AI-powered purpose-built technology for travel & transportation",
+   "contrast_fg_on_accent": 7.01,
+   "contrast_text_on_bg": 14.64
+  },
+  "url": "https://flyr.com",
+  "shot": "flyr",
+  "seconds": 6.3
+ },
+ {
+  "light": {
+   "accent": "#FF5033",
+   "accent-hover": "#D9442B",
+   "accent-light": "#F9E7D8",
+   "accent-text": "#B23824",
+   "accent-foreground": "#0A0A0A",
+   "accent-transparent": "rgba(255, 80, 51, 0.08)",
+   "background-0": "#F9F4E6",
+   "background-1": "#F4F0E2",
+   "background-2": "#F0EBDE",
+   "border-4": "#E7E2D5",
+   "border-6": "#DED9CD",
+   "text-0": "#141414",
+   "text-4": "#4D4C48",
+   "text-8": "#86847D"
+  },
+  "dark": {
+   "accent": "#FF5033",
+   "accent-hover": "#FF6A52",
+   "accent-text": "#FF8D7A",
+   "accent-foreground": "#0A0A0A",
+   "accent-light": "#331914",
+   "background-0": "#0F0F0F",
+   "background-1": "#1A1A1A",
+   "background-2": "#212121",
+   "border-4": "#2F2F2F",
+   "border-6": "#3D3D3D",
+   "text-0": "#F5F5F5",
+   "text-4": "#B0B0B0",
+   "text-8": "#767676"
+  },
+  "shared": {
+   "border-radius-md": "8px",
+   "border-radius-lg": "12px",
+   "default-font-family": "\"instrumentSans\", system-ui, sans-serif"
+  },
+  "css": ":root {\n  --velt-light-mode-accent: #FF5033;\n  --velt-light-mode-accent-hover: #D9442B;\n  --velt-light-mode-accent-light: #F9E7D8;\n  --velt-light-mode-accent-text: #B23824;\n  --velt-light-mode-accent-foreground: #0A0A0A;\n  --velt-light-mode-accent-transparent: rgba(255, 80, 51, 0.08);\n  --velt-light-mode-background-0: #F9F4E6;\n  --velt-light-mode-background-1: #F4F0E2;\n  --velt-light-mode-background-2: #F0EBDE;\n  --velt-light-mode-border-4: #E7E2D5;\n  --velt-light-mode-border-6: #DED9CD;\n  --velt-light-mode-text-0: #141414;\n  --velt-light-mode-text-4: #4D4C48;\n  --velt-light-mode-text-8: #86847D;\n  --velt-border-radius-md: 8px;\n  --velt-border-radius-lg: 12px;\n  --velt-default-font-family: \"instrumentSans\", system-ui, sans-serif;\n}\n:root[data-velt-theme=\"dark\"] {\n  --velt-dark-mode-accent: #FF5033;\n  --velt-dark-mode-accent-hover: #FF6A52;\n  --velt-dark-mode-accent-text: #FF8D7A;\n  --velt-dark-mode-accent-foreground: #0A0A0A;\n  --velt-dark-mode-accent-light: #331914;\n  --velt-dark-mode-background-0: #0F0F0F;\n  --velt-dark-mode-background-1: #1A1A1A;\n  --velt-dark-mode-background-2: #212121;\n  --velt-dark-mode-border-4: #2F2F2F;\n  --velt-dark-mode-border-6: #3D3D3D;\n  --velt-dark-mode-text-0: #F5F5F5;\n  --velt-dark-mode-text-4: #B0B0B0;\n  --velt-dark-mode-text-8: #767676;\n}\n",
+  "evidence": {
+   "accent_from": "most-used brand colour",
+   "font": "instrumentSans",
+   "h1": "The ground truth for Trust & Safety teams",
+   "title": "SafetyKit",
+   "contrast_fg_on_accent": 6.08,
+   "contrast_text_on_bg": 16.77
+  },
+  "url": "https://www.safetykit.com",
+  "shot": "safetykit",
+  "seconds": 4.4
+ },
+ {
+  "light": {
+   "accent": "#F54E00",
+   "accent-hover": "#D04200",
+   "accent-light": "#FEF1EB",
+   "accent-text": "#AC3700",
+   "accent-foreground": "#0A0A0A",
+   "accent-transparent": "rgba(245, 78, 0, 0.08)",
+   "background-0": "#FFFFFF",
+   "background-1": "#FAFAFA",
+   "background-2": "#F5F5F5",
+   "border-4": "#EBEBEB",
+   "border-6": "#E0E0E0",
+   "text-0": "#000000",
+   "text-4": "#404040",
+   "text-8": "#808080"
+  },
+  "dark": {
+   "accent": "#F54E00",
+   "accent-hover": "#F66926",
+   "accent-text": "#F88C59",
+   "accent-foreground": "#0A0A0A",
+   "accent-light": "#32180D",
+   "background-0": "#0F0F0F",
+   "background-1": "#1A1A1A",
+   "background-2": "#212121",
+   "border-4": "#2F2F2F",
+   "border-6": "#3D3D3D",
+   "text-0": "#F5F5F5",
+   "text-4": "#B0B0B0",
+   "text-8": "#767676"
+  },
+  "shared": {
+   "border-radius-md": "8px",
+   "border-radius-lg": "12px",
+   "default-font-family": "\"urbanist\", system-ui, sans-serif"
+  },
+  "css": ":root {\n  --velt-light-mode-accent: #F54E00;\n  --velt-light-mode-accent-hover: #D04200;\n  --velt-light-mode-accent-light: #FEF1EB;\n  --velt-light-mode-accent-text: #AC3700;\n  --velt-light-mode-accent-foreground: #0A0A0A;\n  --velt-light-mode-accent-transparent: rgba(245, 78, 0, 0.08);\n  --velt-light-mode-background-0: #FFFFFF;\n  --velt-light-mode-background-1: #FAFAFA;\n  --velt-light-mode-background-2: #F5F5F5;\n  --velt-light-mode-border-4: #EBEBEB;\n  --velt-light-mode-border-6: #E0E0E0;\n  --velt-light-mode-text-0: #000000;\n  --velt-light-mode-text-4: #404040;\n  --velt-light-mode-text-8: #808080;\n  --velt-border-radius-md: 8px;\n  --velt-border-radius-lg: 12px;\n  --velt-default-font-family: \"urbanist\", system-ui, sans-serif;\n}\n:root[data-velt-theme=\"dark\"] {\n  --velt-dark-mode-accent: #F54E00;\n  --velt-dark-mode-accent-hover: #F66926;\n  --velt-dark-mode-accent-text: #F88C59;\n  --velt-dark-mode-accent-foreground: #0A0A0A;\n  --velt-dark-mode-accent-light: #32180D;\n  --velt-dark-mode-background-0: #0F0F0F;\n  --velt-dark-mode-background-1: #1A1A1A;\n  --velt-dark-mode-background-2: #212121;\n  --velt-dark-mode-border-4: #2F2F2F;\n  --velt-dark-mode-border-6: #3D3D3D;\n  --velt-dark-mode-text-0: #F5F5F5;\n  --velt-dark-mode-text-4: #B0B0B0;\n  --velt-dark-mode-text-8: #767676;\n}\n",
+  "evidence": {
+   "accent_from": "most-used brand colour",
+   "font": "urbanist",
+   "h1": "Add Review and Approvals to Your App",
+   "title": "Velt | Add a pull request to your product \u2014 Review SDK",
+   "contrast_fg_on_accent": 5.63,
+   "contrast_text_on_bg": 21.0
+  },
+  "url": "https://velt.dev",
+  "shot": "velt",
+  "seconds": 4.3
+ }
+]
